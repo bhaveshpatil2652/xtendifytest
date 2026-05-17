@@ -1,0 +1,58 @@
+.uce-events {
+	margin: 1.5em 0;
+}
+
+.uce-events__status {
+	margin: 0;
+	color: inherit;
+}
+
+.uce-events--error .uce-events__status {
+	color: #b32d2e;
+}
+
+.uce-events__items {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.uce-events__item + .uce-events__item {
+	margin-top: 1.25em;
+	padding-top: 1.25em;
+	border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.uce-event__datetime {
+	display: block;
+	font-size: 0.875em;
+	opacity: 0.85;
+	margin-bottom: 0.25em;
+}
+
+.uce-event__title {
+	margin: 0 0 0.5em;
+	font-size: 1.125em;
+	line-height: 1.3;
+}
+
+.uce-event__link {
+	text-decoration: none;
+}
+
+.uce-event__link:hover,
+.uce-event__link:focus {
+	text-decoration: underline;
+}
+
+.uce-event__description,
+.uce-event__location {
+	margin: 0.5em 0 0;
+	font-size: 0.9375em;
+	line-height: 1.5;
+}
+
+.uce-events__empty,
+.uce-events__message {
+	margin: 0;
+}

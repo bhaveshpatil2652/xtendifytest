@@ -1,0 +1,8 @@
+.uce-settings__help {
+	list-style: disc;
+	margin-left: 1.5em;
+}
+
+.uce-settings__help li {
+	margin-bottom: 0.35em;
+}
